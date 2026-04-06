@@ -175,3 +175,46 @@ console.log(resultado)
 let usuario="dev";
 let logado= usuario =="fiap"? "Usuario Logado":"Usuario invalido";
 console.log(logado)
+
+// estrutura de repetição 
+
+// o laço de repetição é utilização quando
+//  sabemos quantas vezes o código vai ser executado
+
+for( let i=1; i<=5;i++){
+    console.log("valor",i);
+}
+
+const linguagens= ["Java","Python","C#"];
+
+for(let i=0; i <linguagens.length;i++){
+    console.log("Linguagens",i,":",linguagens[i])
+}
+
+const tecnologias = ["JS","HTML","CSS"];
+
+for( let tec of tecnologias){
+    console.log("Estudando:",tec)
+}
+
+const carros= {marca:"volks",modelo:"Fusca",ano:1980};
+
+for(let dados in carros){
+    console.log(dados,":",carros[dados])
+}
+
+// while - usamos quando não sabemos a quantidade de vezes
+
+let numero = 1;
+
+while (numero <=10){
+    console.log("contagem",numero);
+    numero++;
+}
+
+//declarado uma variavel indefinida 
+let num;
+while (num !=="0"){
+    num = prompt("Digite um numero ou 0 para sair ")
+    console.log("você digitou",num)
+}
